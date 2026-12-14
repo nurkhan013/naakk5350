@@ -1,0 +1,12 @@
+:root { color-scheme: light dark; font-family: system-ui, sans-serif; }
+body { max-width: 900px; margin: 0 auto; padding: 24px 16px; }
+input, select, button { font: inherit; padding: 8px; }
+#piano { display: flex; margin: 16px 0; overflow-x: auto; }
+.key { flex: 0 0 40px; height: 180px; display: flex; align-items: end; justify-content: center;
+  background: #fff; color: #222; border: 1px solid #333; border-radius: 0 0 6px 6px; touch-action: manipulation; }
+.key.black { flex-basis: 28px; height: 112px; margin: 0 -14px; z-index: 1; background: #222; color: #fff; padding: 8px 0; font-size: 12px; }
+.key.active { background: #ffb703; }
+.row, li { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+ul { padding: 0; }
+li { margin-bottom: 8px; }
+li span { flex: 1; }

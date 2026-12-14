@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pocket Piano</title>
+</head>
+<body>
+  <h1>Pocket Piano</h1>
+  <label>Инструмент
+    <select id="wave"><option value="piano">Пианино</option><option value="acoustic">Акустическая гитара</option><option value="classical">Классическая гитара</option><option value="electric">Электрогитара</option><option value="distortion">Гитара с перегрузом</option></select>
+  </label>
+  <div id="piano"></div>
+  <div class="row">
+    <button id="record">Записать</button>
+    <input id="name" placeholder="Название мелодии" aria-label="Название мелодии">
+    <button id="save">Сохранить</button>
+  </div>
+  <p id="message" role="status"></p>
+  <ul id="melodies"></ul>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
